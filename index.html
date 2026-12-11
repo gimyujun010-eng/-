@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#090914">
+<title>더빙나이트 — 너의 목소리로 완성하는 장면</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;600;700;800;900&display=swap');
+:root{--bg:#090914;--panel:#111120;--panel2:#17172a;--line:rgba(255,255,255,.09);--muted:#9292ad;--text:#f7f6ff;--violet:#9b7bff;--pink:#ff72bd;--cyan:#68dff2;--green:#7ce6bd}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% -10%,#33215d 0,transparent 36%),radial-gradient(ellipse at 0% 55%,#111b3b 0,transparent 32%),var(--bg);color:var(--text);font-family:Manrope,'Noto Sans KR',sans-serif;min-height:100vh}button,input{font:inherit}button{cursor:pointer;color:inherit}.shell{max-width:1200px;margin:auto;padding:22px 28px 60px}.topbar{height:64px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);margin-bottom:54px}.brand{display:flex;align-items:center;gap:11px;font-weight:900;letter-spacing:2px}.brandmark{width:34px;height:34px;border-radius:11px;background:linear-gradient(135deg,var(--violet),var(--pink));display:grid;place-items:center;box-shadow:0 5px 25px #9b7bff55}.brandmark svg{width:18px}.brand small{display:block;font-size:9px;color:var(--muted);letter-spacing:3px;font-weight:600;margin-top:1px}.topright{display:flex;align-items:center;gap:18px;color:var(--muted);font-size:12px}.status{border:1px solid #7ce6bd44;color:var(--green);padding:7px 11px;border-radius:30px;font:10px 'DM Mono';letter-spacing:1px}.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:55px;align-items:center;margin:10px 0 65px}.eyebrow{font:11px 'DM Mono';letter-spacing:3px;color:var(--pink);display:flex;align-items:center;gap:10px}.eyebrow:before{content:'';width:24px;height:1px;background:var(--pink)}h1{font-size:clamp(43px,6vw,76px);line-height:1.02;letter-spacing:-4px;margin:20px 0 20px;font-weight:900}h1 span{background:linear-gradient(100deg,#b69cff 5%,#ff8bc9 75%);-webkit-background-clip:text;color:transparent}.lead{font-size:15px;line-height:1.85;color:#aaa9c2;max-width:480px}.actions{display:flex;gap:12px;margin-top:30px;flex-wrap:wrap}.btn{border:0;border-radius:13px;padding:15px 21px;font-weight:800;font-size:13px;transition:.2s}.btn:hover{transform:translateY(-2px);filter:brightness(1.1)}.primary{background:linear-gradient(110deg,#9b7bff,#d879dc);box-shadow:0 9px 30px #9b7bff35;color:white}.secondary{background:#ffffff0b;border:1px solid var(--line)}.art{height:360px;position:relative;display:grid;place-items:center}.orb{width:270px;height:270px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#f3b5ff,#a07aff 28%,#49318b 58%,#17132c 75%);box-shadow:0 0 80px #9b7bff55, inset -25px -25px 55px #09091488;position:relative}.orb:before,.orb:after{content:'';position:absolute;border:1px solid #cbbaff55;border-radius:50%;inset:-34px;transform:rotate(-25deg) scaleY(.35)}.orb:after{inset:-58px;transform:rotate(35deg) scaleY(.35);border-color:#ff8bc966}.orbcore{position:absolute;inset:0;display:grid;place-items:center;font-size:74px;filter:drop-shadow(0 8px 22px #21123d)}.float{position:absolute;background:#171629dd;border:1px solid #ffffff20;border-radius:14px;padding:12px 15px;backdrop-filter:blur(12px);box-shadow:0 12px 40px #0005;font-size:11px}.float strong{display:block;font-size:13px;margin-bottom:4px}.f1{top:35px;left:0}.f2{right:-4px;top:95px}.f3{bottom:30px;left:25px}.bars{display:flex;align-items:center;gap:3px;height:18px;margin-top:7px}.bars i{width:3px;border-radius:4px;background:var(--pink);height:var(--h)}.sectionhead{display:flex;align-items:end;justify-content:space-between;margin-bottom:18px}.sectionhead h2{font-size:20px;margin:0;letter-spacing:-.7px}.sectionhead p{font-size:11px;color:var(--muted);margin:5px 0 0}.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}.step{background:linear-gradient(145deg,#17172a,#10101c);border:1px solid var(--line);border-radius:16px;padding:17px 15px;min-height:110px}.step .num{font:10px 'DM Mono';color:var(--violet)}.step strong{display:block;font-size:12px;margin:12px 0 4px;letter-spacing:1px}.step span{font-size:10px;color:var(--muted)}.bottom{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);margin-top:55px;padding-top:20px;color:#77778f;font-size:10px}.modalback{position:fixed;inset:0;background:#05050bd9;backdrop-filter:blur(10px);display:none;align-items:center;justify-content:center;padding:18px;z-index:10}.modalback.show{display:flex}.modal{width:min(440px,100%);background:#151526;border:1px solid #ffffff1c;border-radius:22px;padding:25px;box-shadow:0 25px 100px #0009}.modalhead{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px}.modal h3{margin:0;font-size:19px}.close{background:#ffffff10;border:1px solid var(--line);border-radius:9px;width:32px;height:32px}.field{margin:14px 0}.field label{display:block;font-size:11px;color:#aaa9c2;margin-bottom:8px}.field input{width:100%;background:#0d0d19;border:1px solid #ffffff18;border-radius:11px;padding:13px;color:white;outline:none}.field input:focus{border-color:var(--violet)}.hint{font-size:10px;color:var(--muted);line-height:1.6}.modal .btn{width:100%;margin-top:12px}.toast{position:fixed;bottom:24px;left:50%;transform:translate(-50%,20px);opacity:0;background:#24233b;border:1px solid #ffffff25;border-radius:12px;padding:12px 17px;font-size:12px;transition:.25s;z-index:20}.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:760px){.shell{padding:14px 17px 35px}.topbar{margin-bottom:30px}.topright .status{display:none}.hero{grid-template-columns:1fr;gap:8px;margin-bottom:42px}.hero-copy{text-align:center}.eyebrow{justify-content:center}h1{font-size:53px;letter-spacing:-3px;margin:17px 0}.lead{margin:auto;font-size:13px}.actions{justify-content:center}.art{height:270px;order:-1}.orb{width:190px;height:190px}.orbcore{font-size:54px}.f1{left:2px;top:20px}.f2{right:0;top:70px}.f3{left:5px;bottom:10px}.steps{grid-template-columns:repeat(2,1fr)}.step:last-child{grid-column:span 2}.bottom{gap:12px;align-items:flex-start;flex-direction:column}.sectionhead{align-items:flex-start;flex-direction:column;gap:5px}}
+
+/* 간결한 미니멀 디자인 */
+:root{--bg:#101014;--panel:#19191f;--panel2:#202027;--line:rgba(255,255,255,.10);--muted:#a2a2ad;--text:#f5f5f7;--violet:#a78bfa;--pink:#d6a5ff;--cyan:#8bd8e8;--green:#8bd8b5}
+body{background:#101014;font-family:'Noto Sans KR',Manrope,sans-serif}
+.shell{max-width:1080px;padding:20px 28px 48px}
+.topbar{margin-bottom:72px}
+.brandmark{border-radius:9px;box-shadow:none;background:#8b70db}
+.topright{font-size:11px}
+.status{border-color:#ffffff20;color:#c5b6ff}
+.hero{grid-template-columns:1fr;gap:0;margin:0 0 76px}
+.hero-copy{max-width:680px}
+.eyebrow{color:#b9a4ff}
+h1{font-size:clamp(42px,6vw,68px);letter-spacing:-3px;margin:18px 0}
+h1 span{background:none;color:#b9a4ff}
+.lead{font-size:14px;color:#b4b4bf}
+.art{display:none}
+.actions{margin-top:26px}
+.btn{border-radius:9px;padding:13px 18px}
+.primary{background:#8b70db;box-shadow:none}
+.secondary{background:transparent;border:1px solid #ffffff25}
+.sectionhead{margin-bottom:16px}
+.sectionhead h2{font-size:18px}
+.steps{gap:12px}
+.step{background:#19191f;border:1px solid #ffffff12;border-radius:11px;min-height:100px;padding:15px}
+.step .num{color:#b9a4ff}
+.step strong{font-size:11px;letter-spacing:.7px}
+.bottom{margin-top:48px}
+.modal{border-radius:16px;background:#19191f}
+.field input{border-radius:8px}
+@media(max-width:760px){
+ .shell{padding:12px 18px 32px}
+ .topbar{margin-bottom:55px}
+ .hero{grid-template-columns:1fr;margin-bottom:55px}
+ .hero-copy{text-align:left}
+ .eyebrow{justify-content:flex-start}
+ h1{font-size:49px;letter-spacing:-2.5px}
+ .lead{font-size:13px}
+ .actions{justify-content:flex-start}
+ .steps{grid-template-columns:1fr 1fr}
+ .step:last-child{grid-column:span 2}
+ .bottom{flex-direction:column;gap:8px}
+}
+
+</style>
+</head>
+<body>
+<div class="shell">
+<header class="topbar">
+ <div class="brand"><div class="brandmark"><svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.4"><path d="M12 3v18M5 8v8M19 8v8M2 10v4M22 10v4"/></svg></div><div>DUB NIGHT<small>너의 목소리로 완성하는 장면</small></div></div>
+ <div class="topright"><span>친구들과 함께하는 더빙 파티</span><span class="status">● SYSTEM ONLINE</span></div>
+</header>
+<main>
+<section class="hero">
+ <div class="hero-copy">
+  <div class="eyebrow">오늘의 주인공은 바로 너</div>
+  <h1>목소리를<br><span>더해봐!</span></h1>
+  <p class="lead">친구들과 함께 장면 속 주인공이 되어보세요.<br>목소리를 더하고, 웃음을 만들고, 오늘의 명장면을 완성하세요.</p>
+  <div class="actions"><button class="btn primary" onclick="openModal('create')">＋ 새 방 만들기</button><button class="btn secondary" onclick="openModal('join')">초대 코드로 입장하기 ↗</button></div>
+ </div>
+ <div class="art"><div class="orb"><div class="orbcore">🎙️</div></div><div class="float f1"><strong>실시간 녹음</strong><span style="color:var(--green)">● 녹음 준비 완료</span><div class="bars"><i style="--h:7px"></i><i style="--h:14px"></i><i style="--h:10px"></i><i style="--h:17px"></i><i style="--h:8px"></i><i style="--h:13px"></i><i style="--h:5px"></i></div></div><div class="float f2"><strong>최대 5명 참가</strong><span style="color:#b9a7ff">✦ 친구들과 함께 즐겨요</span></div><div class="float f3"><strong>우리만의 장면, 우리만의 규칙</strong><span style="color:#aaa9c2">조금 엉뚱해도 괜찮아요.</span></div></div>
+</section>
+<section><div class="sectionhead"><div><h2>게임 진행 순서</h2><p>다섯 단계를 거쳐 우리만의 더빙 작품을 완성하세요.</p></div><span class="status">5 PHASES</span></div>
+<div class="steps">
+ <div class="step"><div class="num">01 / LOBBY</div><strong>BACKSTAGE</strong><span>친구들과 대기실에서 모이기</span></div>
+ <div class="step"><div class="num">02 / CAST</div><strong>CASTING</strong><span>캐릭터와 대사 정하기</span></div>
+ <div class="step"><div class="num">03 / REC</div><strong>RECORDING</strong><span>각자 맡은 역할 녹음하기</span></div>
+ <div class="step"><div class="num">04 / SHOW</div><strong>PREMIERE</strong><span>함께 완성본 감상하기</span></div>
+ <div class="step"><div class="num">05 / VOTE</div><strong>VOTING</strong><span>오늘의 최고의 더빙 뽑기</span></div>
+</div></section>
+</main>
+<footer class="bottom"><span>© 2026 더빙나이트 · 독립적으로 제작 중인 프로젝트</span><span>친구들과 함께, 더 재미있게.</span></footer>
+</div>
+<div class="modalback" id="modalback" onclick="if(event.target===this)closeModal()"><div class="modal"><div class="modalhead"><h3 id="modaltitle">새 방 만들기</h3><button class="close" onclick="closeModal()">✕</button></div><div id="createfields"><div class="field"><label>방 이름</label><input id="roomname" maxlength="24" placeholder="예: 금요일 밤 더빙단"></div><div class="field"><label>방 비밀번호 (선택 사항)</label><input id="roompass" maxlength="20" type="password" placeholder="비밀번호 입력"></div><p class="hint">현재는 화면 디자인 시제품입니다. 실제 방 생성과 초대 코드 발급은 온라인 서버 연결 후 사용할 수 있습니다.</p><button class="btn primary" onclick="demoNotice()">방 만들기</button></div><div id="joinfields" style="display:none"><div class="field"><label>초대 코드</label><input id="roomcode" maxlength="8" placeholder="예: A7K9Q2"></div><div class="field"><label>방 비밀번호</label><input id="joinpass" type="password" placeholder="비밀번호 입력"></div><p class="hint">현재는 실제 온라인 방에 접속할 수 없습니다. 서버 연결 후 사용할 수 있습니다.</p><button class="btn primary" onclick="demoNotice()">방 입장하기</button></div></div></div>
+<div class="toast" id="toast">아직 서버 연결 전인 시제품입니다. 이 기능은 추후 구현됩니다.</div>
+<script>
+function openModal(type){document.getElementById('modalback').classList.add('show');document.getElementById('modaltitle').textContent=type==='create'?'새 방 만들기':'초대 코드로 입장';document.getElementById('createfields').style.display=type==='create'?'block':'none';document.getElementById('joinfields').style.display=type==='join'?'block':'none'}
+function closeModal(){document.getElementById('modalback').classList.remove('show')}
+function demoNotice(){closeModal();const t=document.getElementById('toast');t.classList.add('show');setTimeout(()=>t.classList.remove('show'),2800)}
+</script>
+</body></html>
